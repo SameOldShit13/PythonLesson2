@@ -1,0 +1,6 @@
+name = input ("Введите Имя ")
+lname = input ("Введите Фамилию ")
+sname = input ("Введите Отчество ")
+y = int(input ("Введите Возраст "))
+p = input ("Введите Город ")
+print (f"ФИО: {name} {lname} {sname};",f"\nВозраст: {y};",f"\nГород: {p}.")
